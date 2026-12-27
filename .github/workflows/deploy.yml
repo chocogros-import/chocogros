@@ -17,6 +17,6 @@ jobs:
       - uses: actions/checkout@v4
       - uses: cloudflare/wrangler-action@v3
         with:
-          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          apiToken: ${{ secrets.CLE }}
           accountId: 259ccc60787e935f1d0914244e4adbb4
           command: pages deploy public --project-name=chocogros --branch=main
